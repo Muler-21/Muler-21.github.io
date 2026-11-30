@@ -24,7 +24,16 @@ const APPS = [
     url:"https://muler-21.github.io/genna-clash/" },
   { icon:"⭐", title:"AMBKidsJoy: Learning Hub, Grades 1 to 8", tag:"Education", color:"#F4B400", live:true,
     desc:"Free, bilingual (Amharic and English) interactive lessons for children, with Kokeb the star as guide. Grades 1 to 4 and Grade 7 are ready now: 257 chapters, a one-picture summary per chapter, experiments, exam practice and Young Innovator challenges. Joyful English (8 levels, Grade 1 to the workplace) has started; more grades are coming. Works on phones and offline.",
-    url:"AMBKidsJoy/" }
+    url:"AMBKidsJoy/" },
+  { icon:"🧭", title:"Research Integrity Compass", tag:"Research", color:"#a855f7", live:true,
+    desc:"Free tool to find an organization's researchers and see which kinds of journals they publish in, from high-impact to predatory, using open scholarly data. Built with Debre Markos University's publication rules as a worked example. No API key needed.",
+    url:"https://muler-21.github.io/Research-Integrity-Compass-/" },
+  { icon:"🐍", title:"Python & R for Agriculture: Zero to Hero", tag:"Education", color:"#F4B400", live:false,
+    desc:"Planned course teaching Python and R side by side for crop and livestock production, with theory, practice and agribusiness. In development.", url:"" },
+  { icon:"🌍", title:"Coding & AI for Africa", tag:"Education", color:"#F4B400", live:false,
+    desc:"Planned bilingual (English and Amharic) coding and AI curriculum from the first school years to advanced level, aimed at African engineers and entrepreneurs. In development.", url:"" },
+  { icon:"🐑", title:"Breed to Business", tag:"Agri-tech", color:"#22c55e", live:false,
+    desc:"Planned curriculum on Ethiopia's crops and livestock breeds, experimental designs and breed development, from the field to a business. In development.", url:"" }
 ];
 
 const POSTS = [];
