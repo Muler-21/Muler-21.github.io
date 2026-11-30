@@ -18,19 +18,19 @@ const APPS = [
     url:"apps/adaptfit/" },
   { icon:"🧬", title:"BreedTeck: breeding and genetics models", tag:"Breeding & Genetics", color:"#14c9a4", live:true,
     desc:"Free, in-browser breeding and genetics models for livestock and crops. Farmers and extension (English and Amharic): response to selection, crossbreeding planner, inbreeding check. Researchers: field-trial analysis, G×E stability (AMMI, GGE), animal-model BLUP and genomic GBLUP. Checked against published examples; data never leave your computer.",
-    url:"https://muler-21.github.io/BreedTeck/" },
+    url:"https://muler-21.github.io/BreedTeck/", doi:"10.5281/zenodo.24692047" },
   { icon:"🌿", title:"Sebel Hakim: plant disease helper", tag:"Agri-tech", color:"#22c55e", live:true,
     desc:"Free app that aims to identify crop diseases from a photo and suggest solutions, for farmers, students and researchers with a focus on Africa. Early version; photos are not stored centrally.",
-    url:"https://muler-21.github.io/sebel-hakim/" },
+    url:"https://muler-21.github.io/sebel-hakim/", doi:"10.5281/zenodo.24115009" },
   { icon:"⚽", title:"Genna Clash", tag:"Education & Games", color:"#f5a524", live:true,
     desc:"Multiplayer classroom quiz game inspired by the traditional Gojjam Genna game. Two teams join a four-letter code and answer timed questions to push the ball to goal. English and Amharic.",
-    url:"https://muler-21.github.io/genna-clash/" },
+    url:"https://muler-21.github.io/genna-clash/", doi:"10.5281/zenodo.24115035" },
   { icon:"⭐", title:"AMBKidsJoy: Learning Hub, Grades 1 to 8", tag:"Education", color:"#F4B400", live:true,
     desc:"Free, bilingual (Amharic and English) interactive lessons for children, with Kokeb the star as guide. Grades 1 to 4 and Grade 7 are ready now: 257 chapters, a one-picture summary per chapter, experiments, exam practice and Young Innovator challenges. Joyful English (8 levels, Grade 1 to the workplace) has started; more grades are coming. Works on phones and offline.",
-    url:"AMBKidsJoy/" },
+    url:"AMBKidsJoy/", doi:"10.5281/zenodo.24115584" },
   { icon:"🧭", title:"Research Integrity Compass", tag:"Research", color:"#a855f7", live:true,
     desc:"Free tool to find an organization's researchers and see which kinds of journals they publish in, from high-impact to predatory, using open scholarly data. Built with Debre Markos University's publication rules as a worked example. No API key needed.",
-    url:"https://muler-21.github.io/Research-Integrity-Compass-/" },
+    url:"https://muler-21.github.io/Research-Integrity-Compass-/", doi:"10.5281/zenodo.24114995" },
   { icon:"🐍", title:"Python & R for Agriculture: Zero to Hero", tag:"Education", color:"#F4B400", live:false,
     desc:"Planned course teaching Python and R side by side for crop and livestock production, with theory, practice and agribusiness. In development.", url:"" },
   { icon:"🌍", title:"Coding & AI for Africa", tag:"Education", color:"#F4B400", live:false,
@@ -93,6 +93,7 @@ const appCard = a => `
     <div class="tags"><span class="tag">${esc(a.tag)}</span><span class="live ${a.live?'':'off'}">● ${a.live?'Live':'Soon'}</span></div></div>
   <h3>${esc(a.title)}</h3><p>${esc(a.desc)}</p>
   ${a.live ? `<a class="open" href="${esc(a.url)}" target="_blank" rel="noopener">Open app →</a>` : ''}
+  ${a.doi ? `<p class="doi" style="font-size:.78rem;margin-top:8px">Cite: <a href="https://doi.org/${esc(a.doi)}" target="_blank" rel="noopener" style="color:var(--accent)">doi.org/${esc(a.doi)}</a></p>` : ''}
 </article>`;
 
 const $ = id => document.getElementById(id);
